@@ -1,0 +1,30 @@
+This is the place to post info about new user-created plugins for Variety, plugin writing tutorials, etc. Feel free to edit, post links and instructions, etc.
+
+Tutorial on writing plugins is here:
+[[ Writing plugins ]]
+
+=== User-submitted plugins ===
+
+[[ Script_xfce_dual_monitor script xfce_dual_monitor ]]
+
+[https://gist.github.com/cmfcmf/7319169 A tumblr quotes plugin]
+
+[https://gist.github.com/goodevilgenius/3878ce0f3e232e3daf5c A quotes plugin that uses the UNIX fortune program]
+
+[http://papy.olympe.in/Variety/Plugins/ChuckNorrisFactsFr.py A quotes plugin for french ChuckNorrisFacts] (just copy the .py file in your ~/.config/variety/plugins/ directory)
+
+[https://github.com/dsbmac/variety-goodreads-quotes Goodreads quotes plugin]
+
+[https://github.com/LG666/variety-vdm-quotes A quotes plugin for french website www.viedemerde.fr]
+
+[https://github.com/amirgi73/variety-german-words A plugin that shows German words with translation and examples] Useful to learn new German Words or review them.
+
+[https://github.com/p-ja/useless-facts-variety Useless facts quotes plugin] Just some useless facts right on your desktop. 
+
+[https://github.com/abstractionmage/unnuetzes-wissen-fur-variety also available in German]
+
+[https://github.com/p-ja/programming-jokes-variety Programming jokes quotes plugin] Jokes about programming as quotes
+
+[https://github.com/Crissium/variety-daily-verse Bible Gateway's verse of the day] Display a daily verse from Bible Gateway on your desktop
+
+[https://github.com/mohammed-switi/Variety-Quran-Verses-Plugin Quran Verse Of The Day ] Display a daily verse from the Quran on your desktop
