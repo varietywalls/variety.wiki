@@ -2,7 +2,7 @@ Please add here image sources for Variety that you think provide quality images,
 Please include: type of image source (Flickr, Media RSS, Wallbase, etc.), configuration parameters that the other users will need to enter (e.g. Flickr user or group URL, Media RSS URL, Wallbase URL, etc.), some description of the type of content and the resolution (e.g. "HD landscapes"), sample images, etc.
 
 
-== Recommendations ==
+## Recommendations
 
 * Flickr, user: http://www.flickr.com/photos/69804513@N05/. Interesting colorful and BW photography, various themes, good resolution: 2048 px.
 * Flickr, user: http://www.flickr.com/photos/stuckincustoms/. Beautiful landscapes, cityscapes and cultural photography.
