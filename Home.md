@@ -1,2 +1,9 @@
-Welcome to the variety wiki!
-Hi Variety is really great. Is there an20yway to configure it to use keyboard shortcuts. Thankx.
+This Wiki is the place for community discussions about Variety. Feel free to edit with information you think will be useful for other users of Variety.
+
+[[Plugins]]
+
+[[Recommended image sources]]
+
+[[Script_xfce_dual_monitor|XFCE dual monitor script]]
+
+[[Script_xfce_three_monitor|XFCE three monitor script]]
