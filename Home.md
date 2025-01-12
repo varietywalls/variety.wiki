@@ -4,3 +4,4 @@ This Wiki is the place for community discussions about Variety. Feel free to edi
 
 [[Recommended image sources]]
 
+[[Configuring the clock]]
