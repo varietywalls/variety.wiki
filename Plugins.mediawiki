@@ -1,7 +1,8 @@
 This is the place to post info about new user-created plugins for Variety, plugin writing tutorials, etc. Feel free to edit, post links and instructions, etc.
 
-Tutorial on writing plugins is here:
+=== Tutorial on writing plugins ===
 [[ Writing plugins ]]
+
 
 === User-created plugins ===
 
