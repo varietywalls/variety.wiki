@@ -3,9 +3,7 @@ This is the place to post info about new user-created plugins for Variety, plugi
 Tutorial on writing plugins is here:
 [[ Writing plugins ]]
 
-=== User-submitted plugins ===
-
-[[ Script_xfce_dual_monitor script xfce_dual_monitor ]]
+=== User-created plugins ===
 
 [https://gist.github.com/cmfcmf/7319169 A tumblr quotes plugin]
 
@@ -28,3 +26,10 @@ Tutorial on writing plugins is here:
 [https://github.com/Crissium/variety-daily-verse Bible Gateway's verse of the day] Display a daily verse from Bible Gateway on your desktop
 
 [https://github.com/mohammed-switi/Variety-Quran-Verses-Plugin Quran Verse Of The Day ] Display a daily verse from the Quran on your desktop
+
+
+=== Other customizations ===
+
+[[ XFCE dual monitor script ]]
+
+[[ XFCE three monitor script ]]
