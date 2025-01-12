@@ -4,6 +4,3 @@ This Wiki is the place for community discussions about Variety. Feel free to edi
 
 [[Recommended image sources]]
 
-[[Script_xfce_dual_monitor|XFCE dual monitor script]]
-
-[[Script_xfce_three_monitor|XFCE three monitor script]]
