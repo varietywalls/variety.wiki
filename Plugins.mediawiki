@@ -28,6 +28,7 @@ This is the place to post info about new user-created plugins for Variety, plugi
 
 [https://github.com/mohammed-switi/Variety-Quran-Verses-Plugin Quran Verse Of The Day ] Display a daily verse from the Quran on your desktop
 
+[https://github.com/linull24/variety-daily-ruanwei-bible] Display a daily verse from [https://github.com/syficy/RuanWeiBible](RuanWeiBible) on your desktop
 
 === Other customizations ===
 
