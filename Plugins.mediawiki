@@ -6,6 +6,8 @@ This is the place to post info about new user-created plugins for Variety, plugi
 
 === User-created plugins ===
 
+[https://github.com/sud0xenn/variety-bg-verse-of-the-day Daily verse from Bhagvad Gita] (Uses vedicscriptures API, edit script according to the needed commentator.)
+
 [https://gist.github.com/cmfcmf/7319169 A tumblr quotes plugin]
 
 [https://gist.github.com/goodevilgenius/3878ce0f3e232e3daf5c A quotes plugin that uses the UNIX fortune program]
